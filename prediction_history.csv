@@ -1,0 +1,4 @@
+timestamp,hotel,arrival_date_month,lead_time,total_nights,total_guests,adr,deposit_type,market_segment,customer_type,previous_cancellations,total_of_special_requests,required_car_parking_spaces,prediction,cancellation_probability_pct,risk_level
+2026-12-19 13:51:23,City Hotel,July,60,3,2,105.0,No Deposit,Online TA,Transient,0,1,0,Likely to Check In,30.4,Moderate Risk
+2026-12-19 13:51:19,City Hotel,July,60,3,2,105.0,No Deposit,Online TA,Transient,0,1,0,Likely to Check In,31.69,Moderate Risk
+2026-12-19 13:51:17,City Hotel,July,60,3,2,105.0,No Deposit,Online TA,Transient,0,1,0,Likely to Check In,31.69,Moderate Risk
